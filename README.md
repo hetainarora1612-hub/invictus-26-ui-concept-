@@ -28,16 +28,16 @@ Then open `http://localhost:8080`.
 Captured in headless Microsoft Edge at 1440 x 900.
 
 ### Intro
-![Invictus intro](screenshots/01-intro.png)
+![Invictus intro](01-intro.png)
 
 ### Home
-![Invictus hero](screenshots/02-hero.png)
+![Invictus hero](02-hero.png)
 
 ### Events
-![Events and contests](screenshots/03-events.png)
+![Events and contests](03-events.png)
 
 ### Delegate Pass
-![Delegate pass after Instant Demo Login](screenshots/04-delegate-pass.png)
+![Delegate pass after Instant Demo Login](04-delegate-pass.png)
 
 ### Campus Map
-![DTU campus map](screenshots/05-campus-map.png)
+![DTU campus map](05-campus-map.png)
